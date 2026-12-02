@@ -75,9 +75,53 @@ Version 3B combines lexical, numerical and semantic features using a Scikit-lear
 - `sd_v3_a.py` — MPNet embedding-based classification.
 - `final_sd_v3_b.py` — Combined feature classification and hyperparameter optimisation.
 
+## Installation and Usage
+
+### 1. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 2. Prepare the dataset
+
+Place a compatible `sms_dataset.csv` file in the root directory.
+
+The dataset must contain the following columns:
+
+- `text`: SMS message content.
+- `target`: Classification label (`ham` or `spam`).
+
+### 3. Generate sentence embeddings
+
+```bash
+python generate_embeddings.py
+```
+
+This step is required for versions 3A and 3B.
+
+### 4. Run the models
+
+```bash
+python sd_v1.py
+python sd_v2.py
+python sd_v3_a.py
+python final_sd_v3_b.py
+```
+
+Each script reports classification accuracy, a confusion
+matrix and a classification report.
+
 ## Reproducibility
 
-The reported results are from the original experiments. Exact reproduction requires the original dataset and corresponding sentence embeddings.
+The reported performance metrics are from the original
+experiments. Exact reproduction requires the original dataset,
+identical data ordering and compatible library versions.
+
+The original dataset is not distributed with this repository
+because its source and redistribution licence could not be
+verified. Alternative datasets may produce different results.
+
 
 ## Licence
 
