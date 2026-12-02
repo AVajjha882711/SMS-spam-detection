@@ -73,7 +73,7 @@ Version 3B combines lexical, numerical and semantic features using a Scikit-lear
 - `sd_v1.py` — CountVectorizer baseline model.
 - `sd_v2.py` — Baseline model with message-length features.
 - `sd_v3_a.py` — MPNet embedding-based classification.
-- `final_sd_v3_b.py` — Combined feature classification and hyperparameter optimisation.
+- `sd_v3_b_final.py` — Combined feature classification and hyperparameter optimisation.
 
 ## Installation and Usage
 
@@ -106,7 +106,7 @@ This step is required for versions 3A and 3B.
 python sd_v1.py
 python sd_v2.py
 python sd_v3_a.py
-python final_sd_v3_b.py
+python sd_v3_b_final.py
 ```
 
 Each script reports classification accuracy, a confusion
