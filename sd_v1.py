@@ -1,4 +1,4 @@
-# SMS SPAM DETECTION - FINAL MODEL
+# SMS SPAM DETECTION - BASELINE MODEL (VERSION 1)
 #
 # Goal:
 # Classify text messages as either ham or spam.
