@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dataset
+sms_dataset.csv
+
+# Generated sentence embeddings
+*.npy
+
+# Saved machine learning models
+*.pkl
+*.joblib
